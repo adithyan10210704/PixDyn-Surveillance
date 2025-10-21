@@ -1,0 +1,15 @@
+# Ignore Python generated files and environments
+__pycache__/
+*.pyc
+*.pyd
+venv/
+.env
+
+# Ignore large output/log folders
+snapshots/
+
+# Ignore large external datasets you don't want to track
+lfw-deepfunnelled/
+
+# Ignore database-related files (if any are local)
+*.db
